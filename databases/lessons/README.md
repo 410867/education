@@ -4,6 +4,7 @@
 
 - [Урок 1. Що таке база даних, СУБД та SQL](001-database-dbms-sql.md) - пройдено; [перевірка практики](../practice/lesson-001/feedback.md).
 - [Урок 2. Реляційні та нереляційні бази даних](002-relational-nosql.md) - пройдено; [перевірка практики](../practice/lesson-002/feedback.md).
+- [Урок 3. PostgreSQL і клієнт-серверна модель](003-postgresql-client-server.md)
 
 Матеріали додаватимуться в процесі навчання.
 

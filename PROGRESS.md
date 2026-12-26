@@ -9,7 +9,7 @@
 | Курс | Пройдено уроків | Основна програма | Прогрес | Статус | Наступний урок |
 | --- | ---: | ---: | ---: | --- | --- |
 | [Backend Development](backend/ROADMAP.md) | 5 | 160 | 3,1% | У процесі | [6. Blocking, Non-blocking та основи Event Loop](backend/lessons/006-blocking-event-loop.md) |
-| [SQL, PostgreSQL та бази даних](databases/ROADMAP.md) | 2 | 90 | 2,2% | У процесі | 3. PostgreSQL і клієнт-серверна модель |
+| [SQL, PostgreSQL та бази даних](databases/ROADMAP.md) | 2 | 90 | 2,2% | У процесі | [3. PostgreSQL і клієнт-серверна модель](databases/lessons/003-postgresql-client-server.md) |
 | **Разом** | **7** | **250** | **2,8%** | У процесі | |
 
 Додатковий модуль NestJS: 0 із 14 уроків (не входить у відсоток основної програми).
@@ -31,7 +31,7 @@
 
 - [x] [1. Що таке база даних, СУБД та SQL](databases/lessons/001-database-dbms-sql.md) - [практика зарахована, 8/10](databases/practice/lesson-001/feedback.md).
 - [x] [2. Реляційні та нереляційні бази даних](databases/lessons/002-relational-nosql.md) - [практика зарахована, 8/10](databases/practice/lesson-002/feedback.md).
-- [ ] 3. PostgreSQL і клієнт-серверна модель - заплановано.
+- [ ] [3. PostgreSQL і клієнт-серверна модель](databases/lessons/003-postgresql-client-server.md) - матеріал опубліковано, проходження не підтверджено.
 
 Практичні завдання уроків 1-2 перевірено та зараховано.
 
@@ -52,3 +52,4 @@
 - 26.12.2026 - урок 1 SQL, PostgreSQL та бази даних завершено, практику зараховано (8/10); наступний урок 2.
 - 26.12.2026 - опубліковано конспект уроку 2 SQL, PostgreSQL та бази даних; прогрес залишається 1/90.
 - 26.12.2026 - урок 2 SQL, PostgreSQL та бази даних завершено, практику зараховано (8/10); наступний урок 3.
+- 26.12.2026 - опубліковано конспект уроку 3 SQL, PostgreSQL та бази даних; прогрес залишається 2/90.
